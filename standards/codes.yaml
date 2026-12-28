@@ -1,0 +1,24 @@
+versions:
+  kds_64_10_20: "2023"
+  kds_64_17_00: "2023"
+  eurotop: "2018"
+  cem: "Part VI (2006)"
+
+allowable_fs:
+  wave:
+    sliding: 1.20
+    overturning: 1.20
+  normal:
+    sliding: 1.20
+    overturning: 1.20
+  seismic:
+    sliding: 1.00
+    overturning: 1.10
+
+eurotop_2018:
+  # Ch. 7 직립/혼성제 계수 (현업 적용 전 원문 공식 예제와 pytest 교차 검증 필수)
+  eq_7_1_mean: {a: 0.047, b: 2.35, c: 1.3}
+  eq_7_2_design: {a: 0.054, b: 2.12, c: 1.3}
+  eq_7_5_mean: {a: 0.050, b: 2.78}
+  eq_7_6_design: {a: 0.062, b: 2.51}
+  impulsive_design_factor: 1.40

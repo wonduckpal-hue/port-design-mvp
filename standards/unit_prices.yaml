@@ -1,0 +1,36 @@
+meta:
+  version: '2026.12'
+  effective_date: 2026-10
+  source: 한국건설기술연구원 건설공사비지수(2026.10)
+  base_cost_index: 130.0
+  current_cost_index: 133.9
+  last_updated_method: index_escalation (2026-12-28 02:10)
+caisson_works:
+  concrete_ready_mix_and_pour: 215000
+  rebar_supply_and_place: 1650000
+  formwork_slip_and_gang: 68000
+  fill_material: 35000
+fabrication_install_tiers:
+- max_hull_weight_ton: 3000.0
+  label: 중형급 (3,000톤 미만 · 중형 FD/크레인)
+  cost_per_ton: 145000
+- max_hull_weight_ton: 6000.0
+  label: 대형급 (3,000~6,000톤 · 대형 FD)
+  cost_per_ton: 175000
+- max_hull_weight_ton: 10000.0
+  label: 초대형급 (6,000~10,000톤 · 초대형 FD)
+  cost_per_ton: 215000
+- max_hull_weight_ton: 999999.0
+  label: 특수 초대형 (10,000톤 초과 · 특수 진수설비)
+  cost_per_ton: 265000
+mound_works:
+  core_stone: 44000
+  armor_stone: 78000
+  bed_leveling: 52000
+replacement_works:
+  dredging_excavation: 19000
+  replacement_stone: 49000
+overhead:
+  indirect_rate: 0.3
+  include_vat: false
+  vat_rate: 0.1
